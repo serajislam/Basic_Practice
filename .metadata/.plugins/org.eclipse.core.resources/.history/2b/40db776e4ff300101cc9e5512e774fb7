@@ -1,0 +1,23 @@
+package javaProgramming_4;
+
+public class JavaProgramming_4 {
+
+	public static void main(String[] args) {
+
+
+		//prime number 
+		int num =13;
+		if(num>1) {
+			for(int i=2;i<num;i++) {
+				if(num%i==0) {
+					System.out.println("Not prime");
+					return;
+				}
+			}
+			System.out.println("prime");
+		}
+		else {
+			System.out.println("Not prime");
+		}
+	}
+	}

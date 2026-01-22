@@ -1,0 +1,92 @@
+package javaProgramming_5;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+
+import org.apache.poi.hpsf.Array;
+
+public class JavaProgramming_5 {
+
+	public static void main(String[] args) {
+
+/*
+		//count even or odd number
+		int num =765432;
+		int even =0;
+		int odd =0;
+		while(num!=0) {
+			int rem =num%10;
+			if(rem%2==0) {
+				even++;
+			}
+			else {
+				odd++;
+			}
+			num=num/10;
+		}
+	
+		System.out.println("Total even no: " + even);
+		System.out.println("Total odd no: " + odd);
+		
+
+		
+		//Factorial
+		int num =5;
+		long factorial =1;
+		
+		for(int i=1;i<=num;i++) {
+			factorial=factorial*i;
+		}
+		System.out.println(factorial);
+	
+
+		//print even or odd number from an array
+		int arr [] = {4,2,11,23,10,65,};
+		int evenDigit =0;
+		int oddDigit =0;
+		
+		ArrayList<Integer> even = new ArrayList<Integer>();
+		ArrayList<Integer> odd = new ArrayList<Integer>();
+		
+		for(int num:arr) {
+			if(num%2==0) {
+				even.add(num);
+				evenDigit++;
+			}
+			else {
+				odd.add(num);
+				oddDigit++;
+			}
+		}
+		
+		System.out.println("Even number: " + even + " | Total even digit " + evenDigit);
+		System.out.println("Odd number: " + odd + " | Total odd digit " + oddDigit);
+		
+
+		//
+		int arr [] = {4,2};
+		int sum=0;
+		for(int sumValue:arr) {
+			sum=sum+sumValue;
+		}
+		
+		System.out.println(sum);
+		
+		*/
+		//find missing number in a array
+		int a [] = {1,2,3,5,6,9,15};
+		
+		Arrays.sort(a);
+		for(int i=0;i<a.length-1;i++) {
+			if(a[i+1] != a[i] +1) {
+				for(int j=a[i]+1;j<a[i+1];j++) {
+					System.out.println(j);
+				}
+			}
+		}
+		
+
+	}
+
+
+}

@@ -1,0 +1,75 @@
+package javaProgramming_3;
+
+import java.util.HashSet;
+import java.util.Set;
+
+import org.apache.commons.io.FileSystemUtils;
+
+public class JavaProgramming_3 {
+
+	public static void main(String[] args) {
+
+
+/*
+		//duplicate char in string
+		String dup = "hello   hello    ";
+		Set<Character> set = new HashSet<Character>();
+		Set<Character> printDuplicate  = new HashSet<Character>();
+		int count =0;
+		for(char ch :dup.toCharArray()) {
+			if(ch !=' ') {
+				if(!set.add(ch)) {
+					if(printDuplicate.add(ch)) {
+						System.out.println(ch);
+						count++;
+					}
+				}
+			}
+			}
+					
+		System.out.println();
+		
+		System.out.println(count);
+	
+
+		//palindrome string
+		
+		String pal = "mam";
+		String orgPal=pal;
+		String result ="";
+		char ch [] =pal.toCharArray();
+		int len =ch.length;
+		for(int i=len-1;i>=0;i--) {
+			result =result+ch[i];
+		}
+		
+		if(orgPal.equals(result)) {
+			System.out.println("Palindrome");
+		}
+		else
+			System.out.println("Not Palindrome");
+			
+
+		//remove space
+		String space = "String   with  space   ";
+		for(int i=0;i<space.length();i++) {
+			if(space.charAt(i) != ' ') {
+				System.out.print(space.charAt(i));
+			}
+		}
+		
+		
+*/
+		//junk 
+		
+		String junk ="Hello %$#@#$%^ world|}{><>";
+		for(int i=0;i<junk.length();i++) {
+			char ch = junk.charAt(i);
+			if(Character.isLowerCase(ch) || ch ==' ') {
+				System.out.print(ch);
+			}
+		}
+	}
+	
+
+}

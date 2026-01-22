@@ -1,0 +1,77 @@
+package javaProgramming_5;
+
+import java.util.ArrayList;
+
+public class JavaProgramming_5 {
+
+	public static void main(String[] args) {
+	
+/*
+		//count even or odd in a number
+		int input =1324978;
+		int even =0;
+		int odd=0;
+		String evenDigit ="";
+		String oddDigit ="";
+		
+		while(input!=0) {
+			int rem =input%10;
+			if(rem%2==0) {
+				even++;
+				evenDigit= rem + " " + evenDigit;
+			}
+			else {
+				odd++;
+				oddDigit = rem + " " + oddDigit;
+			}
+			input=input/10;
+		}
+			
+		System.out.println("Total even no:" + even + " |even digit  " + evenDigit);
+		System.out.println("----------------");
+		System.out.println("Total Odd no:" + odd + " |Odd digit " + oddDigit);
+
+
+		//factorial number
+		int num=0;
+		long fac =1;
+
+			for(int i=1;i<=num;i++) {
+				fac=fac*i;
+			}
+		
+		System.out.println(fac);
+		
+		
+
+		
+		// 
+		int arr [] = {2,4,1,6,3,7,9,10};
+		ArrayList<Integer> even = new ArrayList<Integer>();
+		ArrayList<Integer> odd = new ArrayList<Integer>();
+		
+		for(int num:arr) {
+			if(num%2==0) {
+				even.add(num);
+			}
+			else {
+				odd.add(num);
+			}
+		}
+		
+		System.out.println(even);
+		System.out.println(odd);
+		
+*/
+		
+		int arr [] = {2,4,1};
+		int sum=0;
+		for(int add:arr) {
+			sum=sum+add;
+		}
+		
+		
+	}
+
+
+}

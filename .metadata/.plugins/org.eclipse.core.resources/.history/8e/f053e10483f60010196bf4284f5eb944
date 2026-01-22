@@ -1,0 +1,29 @@
+package javaProgramming_5;
+
+import java.util.ArrayList;
+
+public class JavaProgramming_5 {
+
+	public static void main(String[] args) {
+
+		//count even or odd number
+		int num =765432;
+		int even =0;
+		int odd =0;
+		while(num!=0) {
+			int rem =num%10;
+			if(rem%2==0) {
+				even++;
+			}
+			else {
+				odd++;
+			}
+			num=num/10;
+		}
+	
+		System.out.println("Total even no: " + even);
+		System.out.println("Total odd no: " + odd);
+	}
+
+
+}

@@ -1,0 +1,34 @@
+package javaProgramming_2;
+
+import java.util.HashSet;
+import java.util.Set;
+
+public class JavaProgrammingPractice_2 {
+
+	public static void main(String[] args) {
+
+
+		//duplicate element in string array
+		String [] arr= {"java","Python","JAVA","C++","Java", "Python", " ", "", ""};
+		
+		Set<String> set = new HashSet<String>();
+		Set<String> printDuplicate = new HashSet<String>();
+		int count =0;
+		
+		for(String st:arr) {
+			if(st.isEmpty() || st==null) {
+				continue;
+			}
+			String str =st.toLowerCase();
+			if(!set.add(str)) {
+				if(printDuplicate.add(str)) {
+					System.out.println(str);
+					count++;
+				}
+			}
+		}
+		System.out.println(count);
+		
+	}
+
+}

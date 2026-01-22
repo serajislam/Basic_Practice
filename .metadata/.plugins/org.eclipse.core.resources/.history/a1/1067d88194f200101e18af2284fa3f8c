@@ -1,0 +1,81 @@
+package javaProgramming_2;
+
+import java.util.HashSet;
+import java.util.Set;
+
+public class JavaProgrammingPractice_2 {
+
+	public static void main(String[] args) {
+
+/*
+		//duplicate element in a string
+		String arr[] = { "java", "python", "c", "JAVA", "PyThon", "C#" };
+		Set<String> set = new HashSet<>();
+		Set<String> printedDuplicates = new HashSet<>();
+		for(String st:arr) {
+			String str = st.toLowerCase();
+			if(!set.add(str)) {
+				if(printedDuplicates.add(str)) {
+					System.out.println(str);
+				}
+			}
+		}
+		
+
+		//palindrome 
+		int pal =323;
+		int orgPal =pal;
+		int palCount =0;
+		
+		while(pal!=0) {
+			palCount=palCount*10 + pal%10;
+			pal=pal/10;
+		}
+		if(orgPal==palCount) {
+			System.out.println("Palindrome");
+		}
+		else {
+			System.out.println("Not Palindrome");
+		}
+		
+
+		
+		//reverse string 1;
+		String rev ="Hello";
+		
+		for(int i=rev.length()-1;i>=0;i--) {
+			System.out.print(rev.charAt(i));
+		}
+		
+		
+		//reverse string 2
+		String rev ="Hello";
+		String count ="";
+		char ch []= rev.toCharArray();
+		int len =ch.length;
+		for(int i=len-1;i>=0;i--) {
+			count=count+ch[i];
+		}
+		System.out.println(count);
+		
+
+		//reverse number1
+		int rev =123;
+		while(rev!=0) {
+			System.out.print(rev%10);
+			rev =rev/10;
+		}
+		
+*/
+		//reverse number 2
+		int rev=345;
+		int count =0;
+		while(rev!=0) {
+			count = count*10 + rev%10;
+			rev=rev/10;
+		}
+		System.out.println(count);
+
+	}
+
+}

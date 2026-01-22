@@ -1,0 +1,69 @@
+package javaProgramming_2;
+
+import java.util.HashSet;
+import java.util.Set;
+
+public class JavaProgrammingPractice_2 {
+
+	public static void main(String[] args) {
+
+/*
+		//duplicate element in a string array
+		String arr [] = {"apple","Orange","Banana","APPLE","BANANA"};
+		
+		Set<String> set = new HashSet<String>();
+		Set<String> printDuplicate = new HashSet<String>();
+		int count =0;
+		for(String st:arr) {
+			String str =st.toLowerCase();
+			if(!set.add(str)) {
+				if(printDuplicate.add(str)) {
+					System.out.println(str);
+					count++;
+				}
+			}
+		}
+		System.out.println(count);
+		
+
+		//palindrome number
+		int pal =212;
+		int orgPal =pal;
+		int count =0;
+		
+		while(pal!=0) {
+			count=count*10 + pal%10;
+			pal=pal/10;
+		}
+		if(orgPal==count) {
+			System.out.println("Palindrome");
+		}
+		else
+			System.out.println("Not Palindrome");
+			
+
+		
+		//reverse number 1
+		int rev =1234;
+		while(rev!=0) {
+			System.out.print(rev%10);
+			rev=rev/10;
+		}
+		
+		//reverse number 2
+		int rev =987;
+		int count =0;
+		while(rev!=0) {
+			count=count*10 +rev%10;
+			rev=rev/10;
+		}
+		System.out.println(count);
+	*/
+		// reverse string 1
+		String rev ="Hello";
+		for(int i=rev.length()-1;i>=0;i--) {
+			System.out.print(rev.charAt(i));
+		}
+	}
+
+}

@@ -1,0 +1,40 @@
+package javaProgramming_4;
+
+public class JavaProgramming_4 {
+
+	public static void main(String[] args) {
+
+/*	
+		//prime number
+		int num =10;
+		if(num>1) {
+			for(int i=2;i<num;i++) {
+				if(num%2==0) {
+					System.out.println("Not prime");
+					return;
+				}
+			}
+			System.out.println("prime");
+		}
+		else {
+			System.out.println("Not prime");
+		}
+		
+*/
+		
+		// print even or odd
+		for(int i=2;i<=10;i++) {
+			if(i%2==0) {
+				System.out.println(i);
+			}
+				
+		}
+		System.out.println("---------------------");
+		for(int i=1;i<=10;i++) {
+			if(i%2!=0) {
+				System.out.println(i);
+			}
+		}
+		
+	}
+	}

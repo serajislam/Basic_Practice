@@ -1,0 +1,21 @@
+package javaProgramming_1;
+
+import java.util.Scanner;
+import java.util.StringTokenizer;
+
+public class JavaProgrammingPractice_1 {
+
+	public static void main(String[] args) {
+
+		//count letter in a string
+		String letter = "Hello";
+		int count =0;
+		for(char c:letter.toCharArray()) {
+			if(c!=' ') {
+				count=count+1;
+			}
+		}
+		System.out.println(count);
+}
+	
+}

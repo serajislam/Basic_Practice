@@ -1,0 +1,105 @@
+package javaProgramming_3;
+
+public class VowelsFinder {
+
+	public static void main(String[] args) {
+		
+		String str ="hll";
+		str =str.toLowerCase();
+		boolean found =false;
+		
+		for(int i=0;i<str.length();i++) {
+			char ch =str.charAt(i);
+			if(ch == 'a' || ch=='e' ||ch == 'i' ||ch=='o'||ch=='u' ) {
+				System.out.println(ch + " is a vowel");
+				found=true;
+			}			
+		}
+		
+		if(!found) {
+			for(int i=0;i<str.length();i++) {
+				char ch = str.charAt(i);
+				if(ch >= 'a' && ch<='z') {
+					System.out.println(ch  + " is a consonant");
+					
+				}
+			}
+		}
+		
+		//vowels finder
+				String vowels = "hello";
+				vowels=vowels.toLowerCase();
+				//to store number of vowels
+				int count=0;
+				for(int i=0;i<vowels.length();i++) {
+					char ch = vowels.charAt(i);
+					if(ch =='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u') {
+						
+						//to print only
+						System.out.println(ch);
+						//to store number of vowels
+						count++;
+					}
+				}
+				System.out.println(count);
+				
+
+				
+/*
+	//vowels finder
+			String vowels = "hll";
+			vowels=vowels.toLowerCase();
+			int vowelsCount=0;
+			int conCount=0;
+			boolean found = false;
+			for(int i=0;i<vowels.length();i++) {
+				char ch = vowels.charAt(i);
+				if(ch =='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u') {
+					
+					System.out.println(ch);
+					vowelsCount++;
+					found=true;
+				}
+			}
+			if(found) {
+				System.out.println("Total vowel" + vowelsCount);
+			}
+			else {
+				for(int i=0;i<vowels.length();i++) {
+					char ch =vowels.charAt(i);
+					if(ch>='a' && ch<='z') {
+						System.out.println(ch);
+						conCount++;
+					}
+				}
+				System.out.println(conCount);
+			}
+			
+			
+			
+			
+			
+String input = "hll";
+int vowelsCount = 0;
+int conCount = 0;
+
+for (char ch : input.toLowerCase().toCharArray()) {
+    // Check if it's a vowel
+    if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+        vowelsCount++;
+    } 
+    // Check if it's a letter but NOT a vowel (Consonant)
+    else if (ch >= 'a' && ch <= 'z') {
+        conCount++;
+    }
+}
+
+System.out.println("Vowels: " + vowelsCount);
+System.out.println("Consonants: " + conCount);
+			
+*/
+
+
+	}
+
+}

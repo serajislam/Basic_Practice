@@ -1,0 +1,28 @@
+package javaProgramming_1;
+
+import java.util.Scanner;
+import java.util.StringTokenizer;
+
+public class JavaProgrammingPractice_1 {
+
+	public static void main(String[] args) {
+
+
+		//count letter in a string
+		String letter ="Hi";
+		int count =0;
+		if(letter ==null || letter.trim().isEmpty()) {
+			System.out.println("No letter in string");
+			return;
+		}
+		for(char ch:letter.toCharArray()) {
+			if(ch!=' ') {
+				count=count+1;
+			}
+		}
+		System.out.println(count);
+		
+				
+}
+	
+}

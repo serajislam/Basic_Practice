@@ -1,0 +1,41 @@
+package basicSeleniumPracticeForInterview;
+
+import java.time.Duration;
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class Cal {
+
+	public static void main(String[] args) throws InterruptedException {
+		
+		System.setProperty("webdriver.edge.driver", ".\\Drivers\\msedgedriver.exe");
+		WebDriver driver = new EdgeDriver();
+		driver.manage().deleteAllCookies();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(50));
+		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(50));
+		driver.manage().window().maximize();
+		
+		driver.get("https://webdriveruniversity.com/Datepicker/index.html");
+		
+		//select month
+		String targetMnth = "Jul";
+		WebElement currentMnth= driver.findElement(By.xpath("//select[@aria-label='Select month']"));
+		Select selMonth = new Select(currentMnth);
+		selMonth.selectByVisibleText(targetMnth);
+		
+		//Select year
+		String targetYear ="2030";
+		WebElement currentYear = driver.findElement(By.xpath("//select[@aria-label='Select year']"));
+		Select selYear = new Select(currentYear);
+		selYear.selectByVisibleText(targetYear);
+		
+		
+		
+	}
+
+}
