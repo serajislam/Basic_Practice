@@ -17,4 +17,5 @@
     <fullyQualifiedTypeName name="java.lang.ArrayStoreException"/>
     <fullyQualifiedTypeName name="org.apache.poi.hpsf.Array"/>
     <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="org.openxmlformats.schemas.spreadsheetml.x2006.main.STSourceType"/>
 </qualifiedTypeNameHistroy>
