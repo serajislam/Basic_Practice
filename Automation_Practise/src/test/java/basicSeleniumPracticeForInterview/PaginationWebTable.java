@@ -28,6 +28,7 @@ public class PaginationWebTable {
 		List<WebElement> pages =driver.findElements(By.xpath("//ul[@id='pagination']/li/a"));
 		 for(int i=0;i<pages.size();i++) {
 			 pages.get(i).click();
+			 
 			 List<WebElement> rows = driver.findElements(By.xpath("//table[@id='productTable']/tbody/tr"));
 			 System.out.println("------Data from page no " +(i+1)+ "---------");
 			 for(WebElement row:rows) {
@@ -41,7 +42,7 @@ public class PaginationWebTable {
 		 }
 		 
 */
-		//printing data based on condition. one fount stop clicking
+		//printing data based on condition. one found stop clicking
 		String targetText = "$2.99";
 		boolean found =false;
 		

@@ -8,16 +8,24 @@ public class MethodOverriddeChildAndMain extends MethodOverriddeParent{
 		m.methodOverriddeExm1();
 		m.methodOverriddeExm2();
 		m.methodoverrideChildClassOwnMethod();
-		m.superKeywardExm();
 		m.thisAndSuperkeywordUsage();
 
 	}
 	
 	
 	String colour = "White";
+	public void thisAndSuperkeyword() {
+		System.out.println("I am from child class method for this exm");
+		
+	}
 	public void thisAndSuperkeywordUsage() {
-		System.out.println(colour);
-		System.out.println(super.colour);
+		System.out.println("---------------------------------");
+		this.thisAndSuperkeyword();
+		System.out.println("Coulour variable from child: " + this.colour);
+		System.out.println("---------------------------------");
+		System.out.println("Coulour variable from parent: " + super.colour);
+		super.superKeywardExm();
+		System.out.println("---------------------------------");
 	}
 	
 	
@@ -33,12 +41,5 @@ public class MethodOverriddeChildAndMain extends MethodOverriddeParent{
 	public void methodOverriddeExm2() {
 		System.out.println("I am methodOverriddeExm2");
 	}
-	
-	public void superKeywardExm() {
-		//System.out.println("I am superKeywardExm");
-		super.superKeywardExm();
-	}
-	
-	
 
 }

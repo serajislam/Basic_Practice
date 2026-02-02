@@ -15,7 +15,7 @@ public class MethodOverriddeParent {
 	}
 	
 	public void superKeywardExm() {
-		System.out.println("I am superKeywardExm");
+		System.out.println("I am superKeywardExm from parent");
 		System.out.println("Hello");
 	}
 	

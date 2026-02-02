@@ -7,17 +7,18 @@ public class DuplicateElementInStringArray {
 
 	public static void main(String[] args) {
 
-		String sArray[] = { "java", "python", "c", "", "", "" };
+		String sArray[] = { "java", "python", "c", "", "", "java" };
 		Set<String> hset = new HashSet<>();
 		Set<String> printedDuplicates = new HashSet<>();
 		boolean found=false;
 		
 		for (String s : sArray) {
-			if(s==null || s.trim().isEmpty()) {
-				continue;
-			}
-			String ignoreCase = s.toLowerCase();
 			
+			String ignoreCase = s.toLowerCase().trim();
+			
+			if(s==null || s.isEmpty()) {
+				continue;
+			}			
 			if (!hset.add(ignoreCase)) {
 				if(printedDuplicates.add(ignoreCase)) {
 					System.out.println(ignoreCase);
@@ -40,10 +41,12 @@ public class DuplicateElementInStringArray {
 				int count =0;
 				
 				for(String st:arr) {
+					String str =st.toLowerCase().trim();
+					
 					if(st.isEmpty() || st==null) {
 						continue;
 					}
-					String str =st.toLowerCase();
+					
 					if(!set.add(str)) {
 						if(printDuplicate.add(str)) {
 							System.out.println(str);

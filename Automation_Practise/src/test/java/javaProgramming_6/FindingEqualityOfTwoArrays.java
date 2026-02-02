@@ -23,6 +23,7 @@ public class FindingEqualityOfTwoArrays {
 		
 		if(arr1.length==arr2.length) {
 			for(int i=0;i<arr1.length;i++) {
+				
 				if(arr1[i] != arr2[i]) {
 					status=false;
 				}
@@ -38,6 +39,8 @@ public class FindingEqualityOfTwoArrays {
 		}
 		else
 		System.out.println("Arrays are not equal");
+		
+		
 		
 
 	}

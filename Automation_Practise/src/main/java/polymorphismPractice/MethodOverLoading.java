@@ -4,37 +4,39 @@ public class MethodOverLoading {
 
 	public static void main(String[] args) {
 		
-		MethodOverLoading mol = new MethodOverLoading();
-		mol.addition();
-		mol.addition(20, 30);
-		mol.addition(100, 250, 30);
-		mol.addition("Satveek", "Islam");
+		MethodOverLoading  mo = new MethodOverLoading();
+		mo.addition();
+		mo.addition(20.9, 50.50);
+		mo.addition(50, 10.90);
+		mo.addition(20, 50);
+		
+		
 		
 
 	}
 	
+	
 	int a =10;
-	int b =10;
-	int c =a+b;
+	int b=20;
+	int c = a+b;
 	
 	public void addition() {
 		System.out.println(c);
-		
 	}
 	
 	public void addition(int a,int b) {
-		System.out.println(a+b);
-		
+		int c=a+b;
+		System.out.println(c);
 	}
 	
-	public void addition(int a,int b, int c) {
-		System.out.println(a+b+c);
-	
+	public void addition(double a,double b) {
+		double c=a+b;
+		System.out.println(c);
 	}
 	
-	public void addition(String a, String b) {
-		System.out.println(a +" " +" " +b);
-	
+	public void addition(int a,double b) {
+		double c=a+b;
+		System.out.println(c);
 	}
 	
 	

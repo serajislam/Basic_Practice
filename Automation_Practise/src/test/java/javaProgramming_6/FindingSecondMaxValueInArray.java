@@ -8,15 +8,18 @@ public class FindingSecondMaxValueInArray {
 		int max =Integer.MIN_VALUE;
 		int secMax =Integer.MIN_VALUE;
 		
-		for(int i=1;i<arr.length;i++) {
+		for(int i=0;i<arr.length;i++) {
 			if(arr[i]>max) {
 				secMax=max;
 				max=arr[i];
-			} else if(arr[i]>secMax && arr[i] != max) {
+			} 
+			else if(arr[i]>secMax && arr[i] != max) {
 				secMax=arr[i];
 			}
 		}
 		System.out.println(secMax);
+		
+		
 	}
 
 }

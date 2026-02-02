@@ -5,32 +5,41 @@ import java.util.Arrays;
 import java.util.List;
 
 import org.apache.poi.hpsf.Array;
+import org.openxmlformats.schemas.spreadsheetml.x2006.main.STSourceType;
 
 public class JavaProgramming_5 {
 
 	public static void main(String[] args) {
 
 /*
-		int num =2385415;
-		int evenNum=0;
-		int oddNum =0;
+
+		int num =5466;
+		int even =0;
+		int odd =0;
+		
+		String evenDigit ="";
+		String oddDigit ="";
+		
 		while(num!=0) {
 			int rem =num%10;
 			if(rem%2==0) {
-				evenNum++;
+				even++;
+				evenDigit= rem + " " + evenDigit;
 			}
 			else {
-				oddNum++;
+				odd++;
+				oddDigit= rem + " " + oddDigit;
 			}
 			num=num/10;
 		}
 		
-		System.out.println("Total even no " + evenNum);
-		System.out.println("Total odd no " + oddNum);
+		System.out.println("Total Even: " + even + "|Number of even digit: " + evenDigit);
+		System.out.println("Total Odd: " + odd + "|Number of odd digit: " + oddDigit);
 		
 
+		
 		int num =5;
-		long fac=1;
+		long fac =1;
 		for(int i=1;i<=num;i++) {
 			fac=fac*i;
 		}
@@ -38,31 +47,8 @@ public class JavaProgramming_5 {
 		System.out.println(fac);
 		
 
-		int arr []= {1,2,3,6,10,4,7};
+		int arr [] = {2,5,8};
 		
-		List<Integer> even = new ArrayList<Integer>();
-		List<Integer> odd = new ArrayList<Integer>();
-		
-		int evenCount =0;
-		int oddCount =0;
-		
-		for(int a:arr) {
-			if(a%2==0) {
-				even.add(a);
-				evenCount++;
-			}
-			else {
-				odd.add(a);
-				oddCount++;
-			}
-		}
-		
-		System.out.println(even + "| Even count " +evenCount);
-		System.out.println(odd + "| Odd count " +oddCount);
-		
-
-		
-		int arr []= {1,2,3,6,10};
 		Arrays.sort(arr);
 		
 		for(int i=0;i<arr.length-1;i++) {
@@ -73,16 +59,37 @@ public class JavaProgramming_5 {
 			}
 		}
 		
+
+		
+		int arr [] = {2,5,8};
+		
+		List<Integer> even = new ArrayList<Integer>();
+		List<Integer> odd = new ArrayList<Integer>();
+		
+		for(int i:arr) {
+			if(i%2==0) {
+				even.add(i);
+			}
+			else {
+				odd.add(i);
+			}
+		}
+		
+		System.out.println(even);
+		System.out.println(odd);
+		
 */
 		
-		int arr []= {1,2,3};
+		int arr [] = {2,5,8};
 		int sum=0;
-		for(int sumValue:arr) {
-			sum=sum+sumValue;
+		
+		for(int a:arr) {
+			sum=sum+a;
+			
 		}
 		
 		System.out.println(sum);
-		
+	
 	}
 
 

@@ -11,6 +11,7 @@ public class CountOccuranceOfChraterInString {
 				
 				//just to print. 
 				System.out.print(str.charAt(i));
+				
 				count++;
 			}
 			
