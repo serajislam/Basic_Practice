@@ -10,7 +10,7 @@ public class DuplicateCharacterInString {
 		String dup = "";
 		
 		if (dup == null || dup.isEmpty()) {
-		    System.out.println("no duplicate char");
+		    System.out.println("Empty");
 		    return;
 		}
 		

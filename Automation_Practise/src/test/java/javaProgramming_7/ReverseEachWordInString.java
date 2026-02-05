@@ -14,7 +14,7 @@ public class ReverseEachWordInString {
 			
 			System.out.print(" ");
 		}
-
+		
 	}
 
 }

@@ -8,6 +8,7 @@ public class DuplicateElementInStringArray {
 	public static void main(String[] args) {
 
 		String sArray[] = { "java", "python", "c", "", "", "java" };
+		
 		Set<String> hset = new HashSet<>();
 		Set<String> printedDuplicates = new HashSet<>();
 		boolean found=false;
