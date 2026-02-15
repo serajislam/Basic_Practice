@@ -23,7 +23,7 @@ public class CountDigitInNumber {
 		int len = lenth.length();
 		System.out.println("Digit: " +len);
 
-*/
+
 		
 		//approach 3
 		int num=12097;
@@ -38,6 +38,15 @@ public class CountDigitInNumber {
 			}
 		}
 		System.out.println(count);
+		
+*/
+		
+		int digit = 23456;
+
+		// Convert to String and get length in one line
+		System.out.println(String.valueOf(Math.abs(digit)).length());
 	}
+	
+	
 
 }

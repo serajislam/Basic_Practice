@@ -26,7 +26,7 @@ public class CountCharInString {
 			}
 		}
 		System.out.println(count);
-*/
+
 		
 		
 		
@@ -39,6 +39,12 @@ public class CountCharInString {
 			}
 		}
 		System.out.println(count);
+		
+*/
+		String st ="Hello";
+		int count =st.replace(" ", " ").length();
+		System.out.println(count);
+		
 	}
 
 }

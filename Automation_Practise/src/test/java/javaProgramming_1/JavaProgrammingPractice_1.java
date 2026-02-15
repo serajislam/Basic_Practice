@@ -8,66 +8,82 @@ public class JavaProgrammingPractice_1 {
 	public static void main(String[] args) {
 
 /*
-		String word = "hello";
+
+		String charCount = "hello";
 		int count =0;
-		for(char ch:word.toCharArray()) {
+		for(char ch:charCount.toCharArray()) {
 			if(ch!=' ') {
 				count++;
 			}
 		}
+		
 		System.out.println(count);
 		
 
-		int num =345;
+		int digit =23456;
 		int count =0;
 		
-		if(num==0) {
-			count =1;
+		if(digit==0) {
+			count=1;
 		}
 		else {
-			while(num!=0) {
-				num=num/10;
+			while(digit!=0) {
+				digit=digit/10;
 				count++;
 			}
 		}
 		
-		System.out.println(count);
 		
+		System.out.println(count);
 
-		int num =5;
-		if(num%2==0) {
+
+		int digit =2;
+		
+		
+		if(digit%2==0) {
 			System.out.println("even");
 		}
-		else
+		else {
 			System.out.println("odd");
-			
+		}
+		
 
+		String word="Hi! how are you?";
+		int count =1;
 		
-		String word = "Hi! How are you?";
-		word=word.toLowerCase().trim();
-		int count=1;
+		if(word==null || word.trim().isEmpty()) {
+			System.out.println(0);
+			return;
+		}
 		
-		for(int i=1;i<word.length()-1;i++) {
-			if(word.charAt(i) == ' ' && (word.charAt(i)+1 !=' ')) {
+		for(int i=0;i<word.length()-1;i++) {
+			if(word.charAt(i) == ' ' && (word.charAt(i +1) != ' ')) {
 				count++;
 			}
 		}
+		
 		System.out.println(count);
 		
-*/
+
+		String word="Hi! how are you?";
+		int len=word.trim().split("\\s+").length;
+		System.out.println(len);
+		
+
 		int a=10;
 		int b=20;
-		System.out.println("Before swipping: " + a);
-		System.out.println("Before swipping: " + b);
 		
-		a=a+b; //30
-		b=a-b; //10
-		a =a-b; //20
+		System.out.println("Before swippiung: " + a);
+		System.out.println("Before swippiung: " + b);
 		
-		System.out.println("After swipping: " + a);
-		System.out.println("After swipping: " + b);
+		a=a+b;
+		b=a-b;
+		a=a-b;
 		
+		System.out.println("After swippiung: " + a);
+		System.out.println("After swippiung: " + b);
 		
+*/
 	}
 
 }

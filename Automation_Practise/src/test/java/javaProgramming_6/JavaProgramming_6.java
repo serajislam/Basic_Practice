@@ -8,50 +8,54 @@ public class JavaProgramming_6 {
 
 	public static void main(String[] args) {
 
-/*	
+/*
+		String st ="interview";
 		
-		String str = "Hello how are you?";
-		Map<Character, Integer> map = new HashMap<Character, Integer>();
+		Map<Character,Integer> map = new HashMap<>();
 		
-		for(char ch:str.toCharArray()) {
-			if(ch!=' ') {
-				map.put(ch, map.getOrDefault(ch, 0) +1);
-			}
+		for(char ch:st.toCharArray()) {
+			map.put(ch, map.getOrDefault(ch, 0)+1);
 		}
-
+		
 		System.out.println(map);
 		
 
-		String str = "Hello how are you?";
-		int count =0;
+		String wordOccurance = "Hi! how are you?";
+		String str [] =wordOccurance.split(" ");
 		
-		for(int i=0;i<str.length();i++) {
-			
-				if(str.charAt(i) == 'o') {
-					count++;
-				}
-			
+		Map<String,Integer> map = new HashMap<>();
+		for(String st:str) {
+			map.put(st, map.getOrDefault(st, 0)+1);
+		}
+		
+		System.out.println(map);
+		
+		
+
+		String st ="interview";
+		int count =0;
+		for(int i=0;i<st.length();i++) {
+			if(st.charAt(i)=='i') {
+				count++;
+			}
 		}
 		
 		System.out.println(count);
 		
 
-		
 		int [] arr1= {20,3,100,7,10};
 		int [] arr2= {20,3,100,7,1};
 		
 		if(Arrays.equals(arr1, arr2)) {
 			System.out.println("Equal");
 		}
-		
 		else
 			System.out.println("Not Equal");
 			
-			
 
-		int [] arr1= {20,3,100,7,10};
-		int [] arr2= {20,3,100,7,1};
 		
+		int [] arr1= {20,3,100,7,10};
+		int [] arr2= {20,3,100,7,10};
 		boolean status =true;
 		
 		if(arr1.length==arr2.length) {
@@ -61,12 +65,11 @@ public class JavaProgramming_6 {
 				}
 			}
 		}
-		
 		else {
 			status =false;
 		}
 		
-		if(status ==true) {
+		if(status==true) {
 			System.out.println("Equal");
 		}
 		else
@@ -74,10 +77,10 @@ public class JavaProgramming_6 {
 			
 
 		
-		int [] arr= {20,3,100,7,10};
+		int[] arr = { 20, 30, 100, 7, 10, };
 		
-		int max =arr[0];
-		int min =arr[0];
+		int max=arr[0];
+		int min=arr[0];
 		
 		for(int i:arr) {
 			if(i>max) {
@@ -91,20 +94,17 @@ public class JavaProgramming_6 {
 		System.out.println(max);
 		System.out.println(min);
 		
-
 */
-		
-		int [] arr= {200,3,100,7,10};
-		
-		int max =Integer.MIN_VALUE;
+		int[] arr = { 20, 300, 100, 7, 10, };
+		int max=Integer.MIN_VALUE;
 		int secMax =Integer.MIN_VALUE;
 		
 		for(int i:arr) {
 			if(i>max) {
-				secMax =max;
+				secMax=max;
 				max=i;
 			}
-			else if(i>secMax && i !=max) {
+			else if(i>secMax && i!=max) {
 				secMax=i;
 			}
 		}

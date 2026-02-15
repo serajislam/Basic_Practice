@@ -7,8 +7,7 @@ public class JavaProgramming_4 {
 	public static void main(String[] args) {
 
 /*
-
-		int num=19;
+		int num=4;
 		if(num>1) {
 			for(int i=2;i<num;i++) {
 				if(num%i==0) {
@@ -18,20 +17,17 @@ public class JavaProgramming_4 {
 			}
 			System.out.println("prime");
 		}
-		
 		else {
 			System.out.println("Not prime");
 		}
-		
 
-		for(int i=2;i<=10;i++) {
+		for(int i=1;i<=10;i++) {
 			if(i%2!=0) {
 				System.out.println(i);
 			}
 		}
 		
 
-		
 		int num=5;
 		
 		for(int i=1;i<=num;i++) {
@@ -42,28 +38,26 @@ public class JavaProgramming_4 {
 				System.out.print(k+" ");
 			}
 			System.out.println();
-	
 		}
-		
 		
 
 		int num=5;
 		for(int i=1;i<=num;i++) {
 			for(int j=1;j<=i;j++) {
-				System.out.print(i+ " ");
+				System.out.print(j + " ");
 			}
 			System.out.println();
 		}
 		
 */
-		int num=545;
-		int count =0;
+		int num =45;
+		int sum=0;
 		while(num!=0) {
-			count =count + (num%10);
+			sum = sum +(num%10);
 			num=num/10;
 		}
 		
-		System.out.println(count);
-		
+		System.out.println(sum);
+	
 	}
 	}

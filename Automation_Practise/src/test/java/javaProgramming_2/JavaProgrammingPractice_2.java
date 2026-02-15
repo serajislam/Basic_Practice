@@ -14,14 +14,15 @@ public class JavaProgrammingPractice_2 {
 /*
 
 		String arr [] = { "java", "python", "c", "", "", "Java","C","  ", "PYTHON","C++","C#" };
+		System.out.println("Before removing duplicate" + Arrays.toString(arr));
 		
-		Set<String> set = new HashSet<String>();
-		Set<String> printDuplicate = new HashSet<String>();
+		Set <String> set = new LinkedHashSet<>();
+		Set  <String> printDuplicate = new LinkedHashSet<>();
 		
+		System.out.println("Before removing duplicate ");
 		for(String str:arr) {
-			String st =str.toLowerCase().trim();
-			
-			if(st==null || st.isEmpty()) {
+			String st =str.trim().toLowerCase();
+			if(st ==null || st.isEmpty()) {
 				continue;
 			}
 			if(!set.add(st)) {
@@ -29,92 +30,81 @@ public class JavaProgrammingPractice_2 {
 					System.out.println(st);
 				}
 			}
-	}
-		
-
-
-		String arr [] = { "java", "python", "c", "", "", "Java","C","  ", "PYTHON","C++","C#" };
-		System.out.println("Before removing duplicate: " + Arrays.toString(arr));
-		
-		Set<String> set = new LinkedHashSet<String>();
-		
-		
-		for(String st:arr) {
-			String str =st.toLowerCase().trim();
-			if(str==null || str.isEmpty()) {
-				continue;
-			}
-			if(set.add(str)) {
-				System.out.println(str);
-			}
 		}
 		
-		System.out.println("After removing duplicate: " + set);
-		
 
-		int a=200;
-		int b=60;
+		int a=100;
+		int b=40;
 		int c=30;
 		
 		if(a>b && a>c) {
-			System.out.println("a is greater " + a);
+			System.out.println("a largest no: " +a);
 		}
-		else if(b>a && b>c ) {
-			System.out.println("b is greater " + b);
+		else if(b>a && b>c) {
+			System.out.println("b largest no: " +b);
 		}
-		else
-			System.out.println("c is greater " + c);
-			
-
+		else {
+			System.out.println("c largest no: " +c);
+		}
 		
-		int pal =323;
+
+		int pal=323;
 		int org=pal;
-		int result =0;
+		int result=0;
 		
 		while(pal!=0) {
 			result= result*10 + pal%10;
 			pal=pal/10;
+			
+			
 		}
 		
 		if(org==result) {
-			System.out.println("Palindrome");
+			System.out.println("Palindrome " + org);
 		}
 		else
-			System.out.println("Not Palindrome");
+			System.out.println("not Palindrome " +org);
 			
 
-		int rev =345;
+		
+		int rev=123;
 		while(rev!=0) {
 			System.out.print(rev%10);
 			rev=rev/10;
 		}
-
-
-		int rev =345;
-		int result =0;
-		while(rev!=0) {
-			result= result*10 +rev%10;
-			rev=rev/10;
-		}
 		
+
+		int num=456;
+		int result=0;
+		
+		while(num!=0) {
+			result= result*10 + num%10;
+			num=num/10;
+		}
 		System.out.println(result);
 		
 
-		String rev ="hello";
-		String result ="";
-		
-		char ch []  =rev.toCharArray();
+		String rev = "hello";
+		for(int i=rev.length()-1;i>=0;i--) {
+			System.out.print(rev.charAt(i));
+			
+	
+		}
+
+
+		String rev = "hello";
+		String result= "";
+		char ch [] = rev.toCharArray();
 		int len =ch.length;
+		
 		for(int i=len-1;i>=0;i--) {
 			result=result+ch[i];
 		}
+		
 		System.out.println(result);
 		
 */
-		String rev ="hello";
-		for(int i=rev.length()-1;i>=0;i--) {
-			System.out.print(rev.charAt(i));
-		}
+		
 		
 	}
 

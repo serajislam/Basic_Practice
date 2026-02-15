@@ -13,7 +13,7 @@ public class CountWordInString {
 		StringTokenizer st = new StringTokenizer(count);
 		System.out.println(st.countTokens());
 		
-*/
+
 		
 		//approach 2
 		
@@ -31,17 +31,12 @@ public class CountWordInString {
 			}
 		}
 		System.out.println(count);
-/*	
-		String word = " hello hello worold";
-		int count = 0;
+		
+*/		
+		String word="Hi! how are you?";
+		int len=word.trim().split("\\s+").length;
+		System.out.println(len);
 
-		for (int i = 0; i < word.length(); i++) {
-		    if (word.charAt(i) != ' ' && (i == 0 || word.charAt(i - 1) == ' ')) {
-		        count++;
-		    }
-		}
-		System.out.println(count);
-*/
 	}
 
 }
