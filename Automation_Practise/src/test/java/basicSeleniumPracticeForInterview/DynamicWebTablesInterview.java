@@ -26,11 +26,13 @@ public class DynamicWebTablesInterview {
 		driver.get("https://testautomationpractice.blogspot.com/");
 
 		List<WebElement> rows=driver.findElements(By.xpath("//table[@id='taskTable']/thead/tr"));
+		
 		List<WebElement> header= rows.get(0).findElements(By.tagName("th"));
 		for(WebElement headers:header) {
 			System.out.print(headers.getText() + " | ");
 		}
 		System.out.println();
+		
 		
 		List<WebElement> tableData = driver.findElements(By.xpath("//table[@id='taskTable']/tbody/tr"));
 		for(int i=0;i<tableData.size();i++) {
